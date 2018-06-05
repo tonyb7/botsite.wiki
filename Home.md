@@ -1,3 +1,3 @@
 Welcome to the botsite wiki!
 
-This is a website I made.
+This is a Github pages website I made.
